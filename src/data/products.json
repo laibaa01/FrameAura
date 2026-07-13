@@ -1,0 +1,156 @@
+[
+  {
+    "id": 1,
+    "name": "Elegant Frame 1",
+    "price": 1500,
+    "description": "Premium handcrafted frame",
+    "image": "image1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Elegant Frame 2",
+    "price": 1850,
+    "description": "Premium handcrafted frame",
+    "image": "image2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Elegant Frame 3",
+    "price": 1550,
+    "description": "Premium handcrafted frame",
+    "image": "image3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Elegant Frame 4",
+    "price": 1700,
+    "description": "Premium handcrafted frame",
+    "image": "image4.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Elegant Frame 5",
+    "price": 1950,
+    "description": "Premium handcrafted frame",
+    "image": "image5.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Elegant Frame 6",
+    "price": 2000,
+    "description": "Premium handcrafted frame",
+    "image": "image6.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Elegant Frame 7",
+    "price": 1600,
+    "description": "Premium handcrafted frame",
+    "image": "image7.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Elegant Frame 8",
+    "price": 1750,
+    "description": "Premium handcrafted frame",
+    "image": "image8.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Elegant Frame 9",
+    "price": 1500,
+    "description": "Premium handcrafted frame",
+    "image": "image9.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Elegant Frame 10",
+    "price": 1650,
+    "description": "Premium handcrafted frame",
+    "image": "image10.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Elegant Frame 11",
+    "price": 1800,
+    "description": "Premium handcrafted frame",
+    "image": "image11.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Elegant Frame 12",
+    "price": 1900,
+    "description": "Premium handcrafted frame",
+    "image": "image12.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Elegant Frame 13",
+    "price": 1550,
+    "description": "Premium handcrafted frame",
+    "image": "image13.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Elegant Frame 14",
+    "price": 1750,
+    "description": "Premium handcrafted frame",
+    "image": "image14.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Elegant Frame 15",
+    "price": 1500,
+    "description": "Premium handcrafted frame",
+    "image": "image15.jpg"
+  },
+  {
+    "id": 16,
+    "name": "Elegant Frame 16",
+    "price": 1600,
+    "description": "Premium handcrafted frame",
+    "image": "image16.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Elegant Frame 17",
+    "price": 1850,
+    "description": "Premium handcrafted frame",
+    "image": "image17.jpg"
+  },
+  {
+    "id": 18,
+    "name": "Elegant Frame 18",
+    "price": 1950,
+    "description": "Premium handcrafted frame",
+    "image": "image18.jpg"
+  },
+  {
+    "id": 19,
+    "name": "Elegant Frame 19",
+    "price": 1650,
+    "description": "Premium handcrafted frame",
+    "image": "image19.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Elegant Frame 20",
+    "price": 1800,
+    "description": "Premium handcrafted frame",
+    "image": "image20.jpg"
+  },
+  {
+    "id": 21,
+    "name": "Elegant Frame 21",
+    "price": 1500,
+    "description": "Premium handcrafted frame",
+    "image": "image21.jpg"
+  },
+  {
+    "id": 22,
+    "name": "Elegant Frame 22",
+    "price": 1700,
+    "description": "Premium handcrafted frame",
+    "image": "image22.jpg"
+  }
+]
